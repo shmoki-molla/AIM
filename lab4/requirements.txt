@@ -1,0 +1,2 @@
+-r ../lab3/requirements.txt
+scikit-learn>=1.4

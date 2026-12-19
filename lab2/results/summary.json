@@ -1,0 +1,141 @@
+{
+  "count": 5000,
+  "seed": 42,
+  "bins": 40,
+  "numpy_version": "2.5.3",
+  "matplotlib_version": "3.11.2",
+  "ensembles": [
+    {
+      "size": 2,
+      "distribution": "normal",
+      "construction": "symmetrize",
+      "pair_index_zero_based": 0,
+      "mean_gap": 3.5790594266153573,
+      "normalized_mean": 1.0,
+      "zero_fraction": 0.0,
+      "near_zero_fraction": 0.0072,
+      "ks_distance": 0.006435668604622358
+    },
+    {
+      "size": 4,
+      "distribution": "normal",
+      "construction": "symmetrize",
+      "pair_index_zero_based": 1,
+      "mean_gap": 2.379538175325303,
+      "normalized_mean": 1.0000000000000002,
+      "zero_fraction": 0.0,
+      "near_zero_fraction": 0.0076,
+      "ks_distance": 0.011817213643283031
+    },
+    {
+      "size": 16,
+      "distribution": "normal",
+      "construction": "symmetrize",
+      "pair_index_zero_based": 7,
+      "mean_gap": 1.1139242804986542,
+      "normalized_mean": 1.0,
+      "zero_fraction": 0.0,
+      "near_zero_fraction": 0.0086,
+      "ks_distance": 0.010071468581318077
+    },
+    {
+      "size": 2,
+      "distribution": "bernoulli",
+      "construction": "symmetrize",
+      "pair_index_zero_based": 0,
+      "mean_gap": 3.4068096951763436,
+      "normalized_mean": 1.0,
+      "zero_fraction": 0.2492,
+      "near_zero_fraction": 0.2492,
+      "ks_distance": 0.4121251931795843
+    },
+    {
+      "size": 4,
+      "distribution": "bernoulli",
+      "construction": "symmetrize",
+      "pair_index_zero_based": 1,
+      "mean_gap": 2.5117236040079804,
+      "normalized_mean": 1.0,
+      "zero_fraction": 0.131,
+      "near_zero_fraction": 0.131,
+      "ks_distance": 0.1334389225606734
+    },
+    {
+      "size": 16,
+      "distribution": "bernoulli",
+      "construction": "symmetrize",
+      "pair_index_zero_based": 7,
+      "mean_gap": 1.153738838902312,
+      "normalized_mean": 1.0,
+      "zero_fraction": 0.0,
+      "near_zero_fraction": 0.0106,
+      "ks_distance": 0.007791447307633925
+    },
+    {
+      "size": 2,
+      "distribution": "normal",
+      "construction": "symmetric",
+      "pair_index_zero_based": 0,
+      "mean_gap": 2.143683157264067,
+      "normalized_mean": 1.0,
+      "zero_fraction": 0.0,
+      "near_zero_fraction": 0.0092,
+      "ks_distance": 0.0115410525949899
+    },
+    {
+      "size": 4,
+      "distribution": "normal",
+      "construction": "symmetric",
+      "pair_index_zero_based": 1,
+      "mean_gap": 1.5048770664590772,
+      "normalized_mean": 1.0,
+      "zero_fraction": 0.0,
+      "near_zero_fraction": 0.0098,
+      "ks_distance": 0.011511299617450121
+    },
+    {
+      "size": 16,
+      "distribution": "normal",
+      "construction": "symmetric",
+      "pair_index_zero_based": 7,
+      "mean_gap": 0.7819157105994536,
+      "normalized_mean": 1.0,
+      "zero_fraction": 0.0,
+      "near_zero_fraction": 0.0078,
+      "ks_distance": 0.011619699386182986
+    },
+    {
+      "size": 2,
+      "distribution": "bernoulli",
+      "construction": "symmetric",
+      "pair_index_zero_based": 0,
+      "mean_gap": 2.4143792477980446,
+      "normalized_mean": 1.0,
+      "zero_fraction": 0.0,
+      "near_zero_fraction": 0.0,
+      "ks_distance": 0.41663260335303554
+    },
+    {
+      "size": 4,
+      "distribution": "bernoulli",
+      "construction": "symmetric",
+      "pair_index_zero_based": 1,
+      "mean_gap": 1.7000537269434652,
+      "normalized_mean": 0.9999999999999998,
+      "zero_fraction": 0.1424,
+      "near_zero_fraction": 0.1424,
+      "ks_distance": 0.17556915189883432
+    },
+    {
+      "size": 16,
+      "distribution": "bernoulli",
+      "construction": "symmetric",
+      "pair_index_zero_based": 7,
+      "mean_gap": 0.8088689435895234,
+      "normalized_mean": 1.0,
+      "zero_fraction": 0.0006,
+      "near_zero_fraction": 0.0084,
+      "ks_distance": 0.00885323169471941
+    }
+  ]
+}
